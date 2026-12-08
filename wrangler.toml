@@ -5,7 +5,7 @@ compatibility_date = "2026-12-08"
 [[d1_databases]]
 binding = "DB"
 database_name = "ayn-quotation-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "07eea5e5-b2a1-4cae-b738-d99eb719f522"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
