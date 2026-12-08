@@ -1,0 +1,13 @@
+name = "ayn-quotation-invoice"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-08"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ayn-quotation-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "ayn-quotation-files"

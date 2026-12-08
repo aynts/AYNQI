@@ -1,0 +1,12 @@
+DEPLOY CHECKLIST
+[ ] Existing Cloudflare Pages project name copied exactly
+[ ] D1 database created: ayn-quotation-db
+[ ] database_id replaced in wrangler.toml
+[ ] R2 bucket created: ayn-quotation-files
+[ ] schema.sql executed on remote D1
+[ ] Pages secret AYN_SHARED_KEY set
+[ ] Deploy with Wrangler (not static drag-and-drop)
+[ ] Website opened and Shared Cloud Access Key connected
+[ ] Test: save one quotation, refresh, open it from another device
+[ ] Test: generate PDF, confirm it appears in Cloud PDF Files, download it
+[ ] Keep JSON backups regularly
